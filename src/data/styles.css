@@ -1,14 +1,28 @@
 :root {
 	/* ------- colors ------- */
-	--primary-color: #27272a;
-	--secondary-color: #65656d;
-	--tertiary-color: #acacb4;
-	--quaternary-color: #e4e4e7;
-	--link-color: #14b8a6;
+	--bg-outer: #c96a2e;
+	--bg: #161616;
+	--surface: #1f1f1f;
+	--surface-2: #262626;
+	--border: rgba(255, 255, 255, 0.08);
+	--text: #f5f5f4;
+	--text-muted: #a8a29e;
+	--text-faint: #78716c;
+	--accent: #d9783a;
+	--accent-strong: #e8894a;
+	--accent-soft: rgba(217, 120, 58, 0.14);
+
+	/* legacy names used by the article pages */
+	--primary-color: var(--text);
+	--secondary-color: var(--text-muted);
+	--tertiary-color: var(--text-faint);
+	--quaternary-color: var(--border);
+	--link-color: var(--accent-strong);
 	/* ---------------------- */
 
 	/* ------- fonts ------- */
-	--primary-font: "Heebo", sans-serif;
-	--secondary-font: "Roboto", sans-serif;
+	--heading-font: "Outfit", system-ui, sans-serif;
+	--primary-font: "Inter", system-ui, sans-serif;
+	--secondary-font: var(--heading-font);
 	/* --------------------- */
 }

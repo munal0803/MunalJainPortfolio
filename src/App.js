@@ -1,13 +1,10 @@
 import { useEffect } from "react";
-import { Routes, Route } from "react-router-dom";
+import { Routes, Route, Navigate } from "react-router-dom";
 import ReactGA from "react-ga4";
 
 import Homepage from "./pages/homepage";
-import About from "./pages/about";
-import Projects from "./pages/projects";
 import Articles from "./pages/articles";
 import ReadArticle from "./pages/readArticle";
-import Contact from "./pages/contact";
 import Notfound from "./pages/404";
 
 import { TRACKING_ID } from "./data/tracking";
@@ -23,12 +20,13 @@ function App() {
 	return (
 		<div className="App">
 			<Routes>
-				<Route path="/MunalJainPortfolio" element={<Homepage />} />
-				<Route path="/about" element={<About />} />
-				<Route path="/projects" element={<Projects />} />
+				<Route path="/" element={<Homepage />} />
+				{/* Old pages now live as sections of the homepage */}
+				<Route path="/about" element={<Navigate to="/#about" replace />} />
+				<Route path="/projects" element={<Navigate to="/#projects" replace />} />
+				<Route path="/contact" element={<Navigate to="/#contact" replace />} />
 				<Route path="/articles" element={<Articles />} />
 				<Route path="/article/:slug" element={<ReadArticle />} />
-				<Route path="/contact" element={<Contact />} />
 				<Route path="*" element={<Notfound />} />
 			</Routes>
 		</div>
