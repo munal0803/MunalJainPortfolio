@@ -3,11 +3,11 @@ const asset = (file) => `${process.env.PUBLIC_URL}/${file}`;
 
 const INFO = {
 	main: {
-		title: "Munal Jain | Full-stack & Mobile Developer",
+		title: "Munal Jain | Software Engineer II – AI, Backend & Cloud",
 		name: "Munal Jain",
 		email: "munaljain@gmail.com",
 		logo: asset("logo.png"),
-		location: "India",
+		location: "Pune, India",
 	},
 
 	// Only filled-in links are shown on the site. Add a Twitter or
@@ -21,33 +21,41 @@ const INFO = {
 
 	homepage: {
 		greeting: "I'm Munal Jain, a",
-		role: "Full-stack & Mobile Developer",
+		role: "Software Engineer building AI, Backend & Cloud systems",
 		tagline:
-			"I build scalable web and mobile apps, from clean React and Flutter interfaces to secure cloud backends on GCP.",
+			"I build production AI agents, MCP servers and event-driven pipelines on Google Cloud, with Python, Go, Kubernetes and Terraform.",
 	},
 
 	stats: [
-		{ value: "2+", label: "Years in industry" },
-		{ value: "5+", label: "Open-source projects" },
-		{ value: "15+", label: "Tools & technologies" },
+		{ value: "3+", label: "Years at Deutsche Bank" },
+		{ value: "10+", label: "GCP projects automated" },
+		{ value: "70%", label: "Less manual deployment effort" },
 	],
 
 	about: {
-		title: "I build software that is scalable, secure and easy to use.",
+		title: "I build secure, reliable systems for AI agents and the cloud.",
 		paragraphs: [
-			"I'm a full-stack web and mobile developer based in India, working across React, Flutter, Node.js and Python, with cloud infrastructure on GCP managed through Terraform. I care about code that stays clean and maintainable as a product grows.",
-			"I've built gamified learning platforms, assistive technology apps and real-time tracking systems with Firebase and Firestore. Many of my projects are open source and open for collaboration.",
-			"Outside of work I enjoy painting and art, and exploring new ideas through hackathons and competitions.",
+			"I'm a Software Engineer II (Associate) at Deutsche Bank in Pune, where I work on the bank's platform for production AI agents and build MCP servers, RAG pipelines and the cloud infrastructure behind them on Google Cloud.",
+			"Most of my work sits where backend, cloud and security meet: event-driven pipelines in Go on GKE, CI/CD and Terraform across 10+ GCP projects, and governance tooling that catches policy violations in minutes instead of days.",
+			"Outside work I build mobile and web apps like DrishtiMate, an assistive app for visually impaired users, and I enjoy painting, art and hackathons.",
 		],
 	},
 
 	experience: [
 		{
 			company: "Deutsche Bank",
-			place: "India",
-			role: "Software Engineer",
-			period: "2023 – Present",
+			place: "Pune, India",
+			role: "Associate (SDE II)",
+			period: "Jul 2023 – Present",
 			logo: asset("db.png"),
+			highlights: [
+				"Built MCP servers that let an AI agent review ServiceNow change tickets for Change Advisory Board approvals: they validate a ticket, pull context from related tickets and return a confidence score or the changes needed. Did the agent's prompt engineering.",
+				"Worked on ADA, the bank's secure, governed platform for production AI agents, where teams build agents, MCP servers and RAG pipelines with built-in guardrails and centralized monitoring.",
+				"Built an event-driven pipeline in Go on GKE (Cloud Logging → Pub/Sub) that checks new resources against security policies, raises SCC findings and alerts teams, cutting violation detection from days to minutes.",
+				"Created the SDLC deployment pipeline used by every team in the organization, and built GitHub Actions CI/CD and Terraform for Docker workloads across 10+ GCP projects, reducing manual deployment effort by 70%.",
+				"Led an access-control audit that cut inappropriate privilege escalations by 40%, and improved Sentinel policy rules.",
+				"Mentor junior developers, run code reviews and root-cause analysis on production incidents in a globally distributed Agile team.",
+			],
 		},
 		{
 			company: "Rakuten",
@@ -59,11 +67,25 @@ const INFO = {
 	],
 
 	skills: [
-		{ group: "Frontend", items: ["React", "JavaScript", "HTML", "CSS"] },
-		{ group: "Mobile", items: ["Flutter", "Dart", "Firebase"] },
-		{ group: "Backend", items: ["Node.js", "Python", "REST APIs", "Firestore"] },
-		{ group: "Cloud & DevOps", items: ["GCP", "Terraform", "CI/CD"] },
-		{ group: "AI", items: ["OpenAI", "Gemini", "Prompt engineering", "Computer vision"] },
+		{ group: "Languages", items: ["Python", "Go", "C++", "Java", "TypeScript", "SQL"] },
+		{ group: "Backend", items: ["REST APIs", "Microservices", "FastAPI", "Django"] },
+		{ group: "Cloud & Data", items: ["GCP", "AWS", "BigQuery", "GCS", "PostgreSQL", "MongoDB", "Redis", "Firebase"] },
+		{ group: "DevOps", items: ["Kubernetes", "Docker", "Terraform", "GitHub Actions", "Git", "Linux", "Bash"] },
+		{ group: "AI", items: ["Agentic AI", "MCP", "RAG", "LangChain", "OpenAI", "Claude", "GitHub Copilot"] },
+		{ group: "Frontend", items: ["React", "Flutter"] },
+	],
+
+	education: {
+		degree: "Bachelor of Engineering, Information Technology",
+		school: "Shri G.S. Institute of Technology and Science, Indore",
+		period: "2019 – 2023",
+		detail: "CGPA 8.47 · First Division",
+	},
+
+	certifications: [
+		{ name: "Generative AI Leader", issuer: "Google", date: "Jun 2026" },
+		{ name: "AI Essentials", issuer: "Google", date: "Nov 2026" },
+		{ name: "Google Cloud Engineer", issuer: "Deutsche Bank certified", date: "" },
 	],
 
 	articles: {
@@ -76,8 +98,8 @@ const INFO = {
 		{
 			title: "DrishtiMate",
 			description:
-				"An assistive mobile app that helps visually impaired users recognize and locate everyday objects with the phone camera, with real-time guidance and guardian alerts.",
-			tags: ["Flutter", "Computer vision"],
+				"A cross-platform Flutter app that recognizes objects in real time with YOLOv9 and speaks them aloud for visually impaired users. A Django backend handles accounts, data and emergency services, and Firebase sends real-time guardian alerts.",
+			tags: ["Flutter", "Django", "YOLOv9", "Firebase"],
 			link: "https://github.com/munal0803/DrishtiMate",
 		},
 		{

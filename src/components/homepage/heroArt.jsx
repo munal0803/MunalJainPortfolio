@@ -6,12 +6,12 @@ import "./styles/heroArt.css";
 
 // A code window with the tech stack floating around it, joined by dashed lines.
 const CHIPS = [
-	{ label: "React", className: "chip-react", x: 4, y: 14 },
-	{ label: "Flutter", className: "chip-flutter", x: 76, y: 6 },
-	{ label: "Node.js", className: "chip-node", x: 86, y: 46 },
-	{ label: "Python", className: "chip-python", x: 0, y: 62 },
+	{ label: "Python", className: "chip-python", x: 4, y: 14 },
+	{ label: "Go", className: "chip-flutter", x: 78, y: 6 },
+	{ label: "Kubernetes", className: "chip-react", x: 82, y: 46 },
+	{ label: "MCP · RAG", className: "chip-firebase", x: 0, y: 62 },
 	{ label: "GCP", className: "chip-gcp", x: 78, y: 84 },
-	{ label: "Firebase", className: "chip-firebase", x: 14, y: 92 },
+	{ label: "Terraform", className: "chip-node", x: 14, y: 92 },
 ];
 
 const HeroArt = () => (
@@ -41,17 +41,17 @@ const HeroArt = () => (
 					{"\n"}
 					{"  "}name: <span className="tok-str">"{INFO.main.name}"</span>,
 					{"\n"}
-					{"  "}role: <span className="tok-str">"Full-stack"</span>,
+					{"  "}role: <span className="tok-str">"SDE II"</span>,
 					{"\n"}
-					{"  "}stack: [<span className="tok-str">"React"</span>,{" "}
-					<span className="tok-str">"Flutter"</span>,
+					{"  "}stack: [<span className="tok-str">"Python"</span>,{" "}
+					<span className="tok-str">"Go"</span>,
 					{"\n"}
 					{"          "}
-					<span className="tok-str">"Node"</span>,{" "}
-					<span className="tok-str">"GCP"</span>],
+					<span className="tok-str">"GCP"</span>,{" "}
+					<span className="tok-str">"K8s"</span>],
 					{"\n"}
-					{"  "}shipsTo: [<span className="tok-str">"web"</span>,{" "}
-					<span className="tok-str">"mobile"</span>],
+					{"  "}builds: [<span className="tok-str">"AI agents"</span>,{" "}
+					<span className="tok-str">"cloud"</span>],
 					{"\n"}
 					{"  "}openToWork: <span className="tok-bool">true</span>,
 					{"\n"}

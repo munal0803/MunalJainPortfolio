@@ -1,11 +1,14 @@
 const description =
-	"Munal Jain is a full-stack web and mobile developer working with React, Flutter, Node.js, Python and GCP.";
+	"Munal Jain is a Software Engineer II at Deutsche Bank building AI agents, MCP servers, backend services and cloud infrastructure with Python, Go and GCP.";
 const keywords = [
 	"Munal Jain",
 	"Munal",
-	"full-stack developer",
-	"Flutter developer",
-	"React developer",
+	"software engineer",
+	"AI engineer",
+	"backend developer",
+	"GCP",
+	"Go",
+	"Python",
 	"portfolio",
 ];
 

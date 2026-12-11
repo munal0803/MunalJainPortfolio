@@ -5,7 +5,9 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
 	faArrowRight,
 	faArrowUpRightFromSquare,
+	faCertificate,
 	faEnvelope,
+	faGraduationCap,
 	faLocationDot,
 } from "@fortawesome/free-solid-svg-icons";
 import { faGithub, faLinkedinIn } from "@fortawesome/free-brands-svg-icons";
@@ -176,16 +178,25 @@ const Homepage = () => {
 							<div className="timeline-item" key={job.company}>
 								<div className="timeline-marker" />
 								<div className="job-card">
-									<div className="job-logo">
-										<img src={job.logo} alt={job.company} />
-									</div>
-									<div className="job-info">
-										<div className="job-role">{job.role}</div>
-										<div className="job-company">
-											{job.company} · {job.place}
+									<div className="job-header">
+										<div className="job-logo">
+											<img src={job.logo} alt={job.company} />
 										</div>
+										<div className="job-info">
+											<div className="job-role">{job.role}</div>
+											<div className="job-company">
+												{job.company} · {job.place}
+											</div>
+										</div>
+										<div className="job-period">{job.period}</div>
 									</div>
-									<div className="job-period">{job.period}</div>
+									{job.highlights && (
+										<ul className="job-highlights">
+											{job.highlights.map((item, i) => (
+												<li key={i}>{item}</li>
+											))}
+										</ul>
+									)}
 								</div>
 							</div>
 						))}
@@ -267,6 +278,38 @@ const Homepage = () => {
 					</div>
 				</section>
 
+				{/* ---------- Education & certifications ---------- */}
+				<section id="education" className="section content-wrapper">
+					<SectionHeading eyebrow="Education" title="Learning & certifications" />
+					<div className="edu-grid reveal">
+						<div className="edu-card">
+							<FontAwesomeIcon icon={faGraduationCap} className="edu-icon" />
+							<div className="edu-title">{INFO.education.degree}</div>
+							<div className="edu-school">{INFO.education.school}</div>
+							<div className="edu-meta">
+								<span>{INFO.education.period}</span>
+								<span className="edu-dot">·</span>
+								<span>{INFO.education.detail}</span>
+							</div>
+						</div>
+						<div className="edu-card">
+							<FontAwesomeIcon icon={faCertificate} className="edu-icon" />
+							<div className="edu-title">Certifications</div>
+							<ul className="cert-list">
+								{INFO.certifications.map((cert) => (
+									<li className="cert" key={cert.name}>
+										<div>
+											<div className="cert-name">{cert.name}</div>
+											<div className="cert-issuer">{cert.issuer}</div>
+										</div>
+										{cert.date && <span className="cert-date">{cert.date}</span>}
+									</li>
+								))}
+							</ul>
+						</div>
+					</div>
+				</section>
+
 				{/* ---------- Articles ---------- */}
 				{myArticles.length > 0 && (
 					<section className="section content-wrapper">
@@ -297,8 +340,8 @@ const Homepage = () => {
 							Let's build it together.
 						</h2>
 						<p className="contact-text">
-							I'm open to full-time roles, freelance work and collaborations.
-							I usually reply within a day.
+							I'm open to roles in AI, backend and cloud engineering, and to
+							collaborations. I usually reply within a day.
 						</p>
 						<div className="hero-actions contact-actions">
 							<a href={`mailto:${INFO.main.email}`} className="btn btn-primary">
